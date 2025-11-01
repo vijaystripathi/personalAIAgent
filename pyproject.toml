@@ -1,0 +1,27 @@
+[project]
+name = "personaiagent"
+version = "0.1.0"
+description = "A multi-agent, evaluation-driven AI system built with Pydantic AI, RAG, and OpenTelemetry, designed to store, retrieve, and reason over personal knowledge (like notes, policies, and conversations) with privacy-safe memory and semantic search."
+readme = "README.md"
+requires-python = ">=3.13"
+
+dependencies = [
+  "pydantic-ai",
+  "pydantic-evals>=1.0.1",
+  "typer",
+  "rich",
+  "chromadb>=0.5.4",
+  "sentence-transformers",
+  "langchain", # or langchain-text-splitters
+  "opentelemetry-api",
+  "opentelemetry-sdk",
+  "opentelemetry-exporter-otlp-proto-http",
+  # optional:
+  "fastmcp",
+  "httpx",
+  "torch==2.8.*",
+  "langchain-text-splitters>=1.0.0",
+  "opentelemetry-exporter-otlp>=1.38.0",
+  "opentelemetry-instrumentation-logging>=0.59b0",
+  "opentelemetry-instrumentation-httpx>=0.59b0",
+]
